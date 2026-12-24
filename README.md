@@ -22,8 +22,8 @@ Audit/assurance teams test large transaction datasets, reconcile totals, and spo
 5. **Concentration:** IT Services is the largest category at 28.44% of sample spend; top 5 vendors together are 15.79% — reviewing a short vendor list covers a meaningful share of value.
 
 ## Charts
-![Exception flags](exception-flags.png)
-![Spend by category](spend-by-category.png)
+![Exception flags](exception-flags.jpeg)
+![Spend by category](spend-by-category.jpeg)
 
 ## Limitations
 - Sample data is synthetic; patterns do not describe any real company.
